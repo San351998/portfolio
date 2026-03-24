@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { fadeUp } from "../lib/animations";
 import { FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { fadeUp } from "../lib/animations";
 
 export default function Contact() {
   return (
